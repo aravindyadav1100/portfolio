@@ -16,7 +16,7 @@ let About = () => {
           <div className="w-full lg:w-2/3">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-textBright mb-6">About Me</h2>
             <p className="text-textMuted text-lg leading-relaxed mb-4">
-              Motivated B.Sc. graduate and Python Full Stack Developer with a strong foundation in Python, object-oriented programming, Django, React.js, JavaScript, HTML5, CSS3, Bootstrap, and MySQL. I enjoy building responsive web applications and continuously improving my development skills through practical projects.
+              Motivated B.Sc. graduate and aspiring Python Full Stack Developer with a strong foundation in Python, Object-Oriented Programming (OOP), Django, React.js, JavaScript, HTML5, CSS3, Bootstrap, and MySQL. Skilled in developing responsive web applications, implementing application functionality, and working with databases. Passionate about learning new technologies, solving problems, and applying technical skills to real-world projects.
             </p>
             {/* <div className="mt-6 text-textMuted font-mono text-sm leading-7">
               <p><span className="text-accent">Education:</span> B.Sc. — MVS Government Arts &amp; Science College</p>

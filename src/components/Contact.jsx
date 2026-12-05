@@ -20,7 +20,7 @@ const Contact = () => {
         </motion.div>
 
         <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 mt-6 items-start">
-          {/* <motion.form
+          <motion.form
             action="https://formsubmit.co/aravindmekala1100@gmail.com"
             method="POST"
             initial={{ opacity: 0, x: -30 }}
@@ -77,7 +77,7 @@ const Contact = () => {
               <FaPaperPlane />
               Send Message
             </button>
-          </motion.form> */}
+          </motion.form>
 
           <motion.div
             initial={{ opacity: 0, x: 40 }}
